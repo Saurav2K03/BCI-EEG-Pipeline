@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+eeg_env/
+.venv/
+venv/
+
+# Dataset files (too large for git)
+BCICIV_2a_gdf/
+BCICIV_2b_gdf/
+emotiv_data/
+*.gdf
+*.mat
+
+# Model outputs & cached files
+pipeline_outputs_*/
+*.h5
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
